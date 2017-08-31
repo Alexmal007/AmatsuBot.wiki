@@ -5,7 +5,7 @@ This command will give you a map, based on your top scores. Works for 4k and 7k 
 
 `!r [keys]`
 
-Example:
+Example: ![](http://puu.sh/xo3OX/1a903f62a6.jpg)
 
 
 ### 2. Calculating pp. (/np)
@@ -13,7 +13,7 @@ This will show amount of pp for a  specific map. Works for mania-mode map only. 
 
 `/np`
 
-Example:
+Example: ![](http://puu.sh/xo3Qp/c2c4f4cd03.jpg)
 
 
 ### 3. Advanced pp calculating.
@@ -21,5 +21,5 @@ This will show amount of pp for specific accuracy and score. Score input is requ
 
 `!acc [acc] [score]`
 
-Example:
+Example: ![](http://puu.sh/xo3Rf/f09c2dc6a5.jpg)
 
