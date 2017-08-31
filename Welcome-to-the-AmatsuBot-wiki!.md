@@ -1,4 +1,3 @@
-# **Welcome to the AmatsuBot wiki!**
 ## Command list:
 ### 1. Recommendations.
 This command will give you a map, based on your top scores. Works for 4k and 7k for now. Usage:
