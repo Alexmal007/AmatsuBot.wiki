@@ -1,7 +1,9 @@
 # **Welcome to the AmatsuBot wiki!**
 ## Command list:
 ### 1. HALP!
-It shows you link to this page.
+It shows you link to this page. Usage:
+
+`!help` or `!info`
 
 
 ### 2. Recommendations.
