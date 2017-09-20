@@ -33,6 +33,6 @@ Example: ![](http://puu.sh/xo3Rf/f09c2dc6a5.jpg)
 ### 5. Custom recommendations.
 Learning new key mode? Or wanna get some hard stuff? This command is for you. Usage:
 
-`!dif [keys] [difficulty]`
+`!dif [keys] [difficulty]` or `!dif [keys] [min difficulty] [max difficulty]`
 
 Example: ![]()
