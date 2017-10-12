@@ -35,4 +35,4 @@ Learning new key mode? Or wanna get some hard stuff? This command is for you. Us
 
 `!dif [keys] [difficulty]` or `!dif [keys] [min difficulty] [max difficulty]`
 
-Example: ![]()
+Example: ![](http://puu.sh/xWcwY/982b6b8886.jpg)
