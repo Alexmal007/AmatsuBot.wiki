@@ -6,7 +6,7 @@ Calculations are **nomod only**.
 
 ## Command list:
 ### 1. HALP!
-It shows you link to this page. Usage:
+It shows you a link to this page. Usage:
 
 `!help` or `!info`
 
